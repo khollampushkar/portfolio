@@ -40,7 +40,7 @@
       justify-content: space-between;
       align-items: center;
       padding: 0.9rem 1.5rem;
-      background: rgba(11, 17, 30, 0.82);
+      background: rgba(11, 17, 30, 0.85);
       backdrop-filter: blur(12px);
       border: 1px solid rgba(255, 255, 255, 0.08);
       border-radius: 14px;
@@ -153,7 +153,7 @@
       border: 1px solid rgba(129, 140, 248, 0.45);
     }
     .btn-resume:hover { border-color: var(--accent-2); }
-    section { padding: 3.5rem 0; }
+    section { padding: 4.5rem 0 2.5rem; scroll-margin-top: 80px; }
     h2 {
       font-size: 1.65rem;
       margin-bottom: 1.6rem;
@@ -182,7 +182,7 @@
       flex-direction: column;
       justify-content: space-between;
     }
-    .card:hover { border-color: var(--accent); }
+    .card:hover { border-color: var(--accent); transform: translateY(-4px); }
     .card-header {
       display: flex;
       justify-content: space-between;
@@ -197,6 +197,7 @@
       background: rgba(56, 189, 248, 0.1);
       padding: 0.22rem 0.6rem;
       border-radius: 6px;
+      white-space: nowrap;
     }
     .card ul {
       padding-left: 1.15rem;
@@ -254,11 +255,6 @@
       padding: 0.32rem 0.7rem;
       border-radius: 6px;
       font-size: 0.83rem;
-    }
-    .timeline {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 1.5rem;
     }
     .timeline-card {
       background: var(--card);
@@ -334,3 +330,4 @@
       <div class="btn-group">
         <a href="#projects" class="btn">View Cloud Projects</a>
         <a href="Pushkar_Khollam_Resume.pdf" download="Pushkar_Khollam_Resume.pdf" target="_blank" class="btn btn-resume">Download Resume (PDF)</a>
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
