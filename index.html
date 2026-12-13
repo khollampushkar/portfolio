@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pushkar Khollam | Cloud &amp; DevOps Engineer</title>
+  <title>Pushkar Khollam | Cloud & DevOps Engineer</title>
   <style>
     :root {
       --bg: #070b14;
@@ -64,7 +64,7 @@
     }
     nav a:hover { color: var(--accent); }
     .hero {
-      min-height: 78vh;
+      min-height: 75vh;
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -82,7 +82,6 @@
       border-radius: 999px;
       font-size: 0.85rem;
       margin-bottom: 1.4rem;
-      animation: float 3s ease-in-out infinite;
     }
     .dot {
       width: 8px;
@@ -90,10 +89,6 @@
       background: var(--success);
       border-radius: 50%;
       box-shadow: 0 0 10px var(--success);
-    }
-    @keyframes float {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-6px); }
     }
     .hero h1 {
       font-size: clamp(2.3rem, 5.5vw, 3.8rem);
@@ -113,13 +108,6 @@
       min-height: 2.2rem;
       margin-bottom: 1.25rem;
     }
-    .cursor {
-      display: inline-block;
-      width: 2.5px;
-      background: var(--accent);
-      animation: blink 0.8s infinite;
-    }
-    @keyframes blink { 50% { opacity: 0; } }
     .hero p {
       color: var(--muted);
       font-size: 1.08rem;
@@ -153,7 +141,7 @@
       border: 1px solid rgba(129, 140, 248, 0.45);
     }
     .btn-resume:hover { border-color: var(--accent-2); }
-    section { padding: 4.5rem 0 2.5rem; scroll-margin-top: 80px; }
+    section { padding: 4.5rem 0 2rem; scroll-margin-top: 85px; }
     h2 {
       font-size: 1.65rem;
       margin-bottom: 1.6rem;
@@ -197,7 +185,6 @@
       background: rgba(56, 189, 248, 0.1);
       padding: 0.22rem 0.6rem;
       border-radius: 6px;
-      white-space: nowrap;
     }
     .card ul {
       padding-left: 1.15rem;
@@ -321,9 +308,7 @@
         Cloud &amp; DevOps Intern @ Exlearn Technologies • Pune, India
       </div>
       <h1>Pushkar Nilesh <span class="gradient-text">Khollam</span></h1>
-      <div class="typing-wrapper">
-        &gt; <span id="typed-text"></span><span class="cursor">&nbsp;</span>
-      </div>
+      <div class="typing-wrapper">&gt; <span id="typed-text"></span></div>
       <p>
         Cloud &amp; DevOps Engineer passionate about architecting resilient, high-availability AWS infrastructure and automating deployment workflows. Skilled in Linux administration, VPC networking, containerization, and Infrastructure as Code.
       </p>
@@ -331,3 +316,181 @@
         <a href="#projects" class="btn">View Cloud Projects</a>
         <a href="Pushkar_Khollam_Resume.pdf" download="Pushkar_Khollam_Resume.pdf" target="_blank" class="btn btn-resume">Download Resume (PDF)</a>
         <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline">LinkedIn</a>
+      </div>
+    </div>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="timeline-card">
+        <div class="timeline-date">June 2026 – Present</div>
+        <h3>Cloud &amp; DevOps Intern</h3>
+        <div class="timeline-sub">Exlearn Technologies • Pune, Maharashtra</div>
+        <ul style="padding-left: 1.2rem; color: var(--muted); font-size: 0.95rem;">
+          <li>Architecting and managing hands-on AWS cloud infrastructure and DevOps workflows.</li>
+          <li>Administering Linux environments, configuring network routing, and troubleshooting cloud services.</li>
+          <li>Executing infrastructure provisioning, application deployment, and real-world system administration projects.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Featured Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <div class="card-header">
+              <h3>AWS Three-Tier Web Application</h3>
+              <span class="card-type">Cloud &amp; DevOps</span>
+            </div>
+            <ul>
+              <li>Deployed three-tier architecture in AWS Mumbai (ap-south-1) using a custom VPC with 2 public and 4 private subnets across 2 AZs.</li>
+              <li>Hosted React frontend on EC2 with Nginx reverse proxy, Node.js/Express backend on private EC2s behind an internal ALB, and Amazon RDS MySQL.</li>
+              <li>Configured Auto Scaling Groups, Launch Templates, IAM roles, S3 artifacts, NAT Gateways, and tiered Security Groups.</li>
+            </ul>
+            <div class="tags">
+              <span>AWS</span><span>VPC</span><span>EC2</span><span>RDS</span><span>ALB</span><span>Auto Scaling</span><span>Nginx</span><span>Node.js</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub Repo &rarr;</a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">Architecture &rarr;</a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">Demo Video &rarr;</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-header">
+              <h3>Zoo Management System</h3>
+              <span class="card-type">Full-Stack Web</span>
+            </div>
+            <ul>
+              <li>Built a centralized web platform for managing zoo administration, animal profiles, enclosure assignments, and ticket expense tracking.</li>
+              <li>Developed responsive frontend interfaces with Bootstrap and server-side PHP logic backed by a relational MySQL database.</li>
+              <li>Engineered secure admin authentication, full CRUD workflows, and complete UML system design documentation.</li>
+            </ul>
+            <div class="tags">
+              <span>PHP</span><span>MySQL</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Bootstrap</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub Repo &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Stack</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>// Cloud &amp; DevOps</h3>
+          <div class="pill-wrap">
+            <span class="pill">AWS (EC2, VPC, S3, RDS, IAM, ALB)</span>
+            <span class="pill">Docker &amp; Kubernetes</span>
+            <span class="pill">Terraform &amp; Ansible</span>
+            <span class="pill">Jenkins, Helm &amp; Git</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>// Systems, Networking &amp; Code</h3>
+          <div class="pill-wrap">
+            <span class="pill">Linux (Ubuntu/RHEL) &amp; Bash</span>
+            <span class="pill">TCP/IP, Subnetting, DNS &amp; NAT</span>
+            <span class="pill">CloudWatch, Prometheus &amp; Grafana</span>
+            <span class="pill">Python, Node.js, PHP &amp; MySQL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="timeline-card">
+        <div class="timeline-date">2022 – 2025 • CGPA: 7.75 / 10</div>
+        <h3>B.Sc. in Computer Science</h3>
+        <div class="timeline-sub">Savitribai Phule Pune University (SPPU)</div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact-box">
+        <h2>Let's Connect</h2>
+        <p>Open to Cloud &amp; DevOps opportunities and infrastructure collaborations.</p>
+        <div class="contact-meta">
+          <span>Pune, Maharashtra, India</span>
+          <span>+91 9922852649</span>
+          <span>khollampushkar@gmail.com</span>
+        </div>
+        <div class="btn-group" style="justify-content: center;">
+          <a href="mailto:khollampushkar@gmail.com" class="btn">Send Email</a>
+          <a href="Pushkar_Khollam_Resume.pdf" download="Pushkar_Khollam_Resume.pdf" target="_blank" class="btn btn-resume">Download Resume</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Pushkar Nilesh Khollam &bull; Hosted on Netlify</p>
+    </footer>
+  </div>
+
+  <script>
+    const roles = ["AWS Cloud Architectures", "CI/CD & DevOps Pipelines", "Secure VPCs & Linux Servers", "Docker & Kubernetes Workloads"];
+    let rIdx = 0, cIdx = 0, del = false;
+    const el = document.getElementById("typed-text");
+    function typeLoop() {
+      const word = roles[rIdx];
+      el.textContent = del ? word.substring(0, cIdx--) : word.substring(0, cIdx++);
+      let speed = del ? 40 : 80;
+      if (!del && cIdx === word.length + 1) { speed = 1600; del = true; }
+      else if (del && cIdx < 0) { del = false; rIdx = (rIdx + 1) % roles.length; speed = 300; }
+      setTimeout(typeLoop, speed);
+    }
+    typeLoop();
+
+    const canvas = document.getElementById("bg-canvas");
+    const ctx = canvas.getContext("2d");
+    let dots = new Array();
+    function init() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      dots = new Array();
+      for (let i = 0; i < 45; i++) {
+        dots.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          vx: (Math.random() - 0.5) * 0.6,
+          vy: (Math.random() - 0.5) * 0.6
+        });
+      }
+    }
+    function draw() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      dots.forEach((d, i) => {
+        d.x += d.vx; d.y += d.vy;
+        if (d.x < 0 || d.x > canvas.width) d.vx *= -1;
+        if (d.y < 0 || d.y > canvas.height) d.vy *= -1;
+        ctx.beginPath();
+        ctx.arc(d.x, d.y, 2, 0, Math.PI * 2);
+        ctx.fillStyle = "rgba(56,189,248,0.5)";
+        ctx.fill();
+        for (let j = i + 1; j < dots.length; j++) {
+          const dist = Math.hypot(d.x - dots[j].x, d.y - dots[j].y);
+          if (dist < 120) {
+            ctx.beginPath();
+            ctx.strokeStyle = `rgba(56,189,248,${0.15 * (1 - dist / 120)})`;
+            ctx.moveTo(d.x, d.y);
+            ctx.lineTo(dots[j].x, dots[j].y);
+            ctx.stroke();
+          }
+        }
+      });
+      requestAnimationFrame(draw);
+    }
+    window.addEventListener("resize", init);
+    init();
+    draw();
+  </script>
+</body>
+</html>
